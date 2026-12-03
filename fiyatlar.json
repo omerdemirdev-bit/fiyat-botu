@@ -20792,52 +20792,52 @@
     {
         "marka": "Genel",
         "urun_adi": "ÇP 514",
-        "fiyat": "23x42x12 cm 00 Boy 3 Adet NH Kaide Mevcut"
+        "fiyat": "23x42x12 cm Kofra Kutusu 00 NH Kaideli"
     },
     {
         "marka": "Genel",
         "urun_adi": "ÇP 513",
-        "fiyat": "22x42x12 cm 00 Boy 160A Yük Kesici Mevcut"
+        "fiyat": "22x42x12 cm 00 Boy 160A Yük Kesicili Kofra"
     },
     {
         "marka": "Genel",
         "urun_adi": "ÇP 513 R",
-        "fiyat": "22x42x12 cm 00 Boy Yük Kesici + 2 Adet Rakor Mevcut"
+        "fiyat": "22x42x12 cm 00 Boy Yük Kesicili Kofra + 2 Adet Rakor"
     },
     {
         "marka": "Genel",
         "urun_adi": "ÇP 516",
-        "fiyat": "22x30x12 cm  3 Adet 00 Boy NH (Boş)"
+        "fiyat": "22x30x12 cm  3 Adet 00 Boy NH (Boş) Kofra"
     },
     {
         "marka": "Genel",
         "urun_adi": "ÇP 517",
-        "fiyat": "30x42x15 cm  3 Adet 1 Boy NH (Boş)"
+        "fiyat": "30x42x15 cm  3 Adet 1 Boy NH (Boş) Kofra"
     },
     {
         "marka": "Genel",
         "urun_adi": "ÇP 518",
-        "fiyat": "37x58x18 cm  3 Adet 2 Boy NH (Boş)"
+        "fiyat": "37x58x18 cm  3 Adet 2 Boy NH (Boş) Kofra"
     },
     {
         "marka": "Genel",
         "urun_adi": "ÇP 519",
-        "fiyat": "37x58x18 cm  3 Adet 3 Boy NH (Boş)"
+        "fiyat": "37x58x18 cm  3 Adet 3 Boy NH (Boş) Kofra"
     },
     {
         "marka": "Genel",
         "urun_adi": "ÇP 561",
-        "fiyat": "30x42x15 cm 1 Boy 250 A Yük Kesicili"
+        "fiyat": "30x42x15 cm 1 Boy 250 A Yük Kesicili Kofra (Dolu)"
     },
     {
         "marka": "Genel",
         "urun_adi": "ÇP 562",
-        "fiyat": "37x58x18 cm 2 Boy 400 A Yük Kesicili"
+        "fiyat": "37x58x18 cm 2 Boy 400 A Yük Kesicili Kofra (Dolu)"
     },
     {
         "marka": "Genel",
         "urun_adi": "ÇP 563",
-        "fiyat": "37x58x18 cm 3 Boy 630 A Yük Kesicili"
+        "fiyat": "37x58x18 cm 3 Boy 630 A Yük Kesicili Kofra (Dolu)"
     },
     {
         "marka": "Genel",
@@ -20976,8 +20976,8 @@
     },
     {
         "marka": "Genel",
-        "urun_adi": "KOD",
-        "fiyat": "A-BT Serisi Terminal Buton ve Klemens Kutuları"
+        "urun_adi": "A-BT Terminal Metal Buat, Buton ve Klemens Kutuları Flanşsız (Taban Sacı Yok)",
+        "fiyat": "FİYAT"
     },
     {
         "marka": "Genel",
@@ -21177,7 +21177,7 @@
     {
         "marka": "Genel",
         "urun_adi": "ÇP 115 CH",
-        "fiyat": "650x1100x250  x5 Elektronik Syç. + K.A.K + Akım Trf. + Toroid + 400 A Kompak Yeri"
+        "fiyat": "650x1100x250  x5 Elektronik Syç. + K.A.K + Akım Trf. + Toroid + 400 A Kompak"
     },
     {
         "marka": "Genel",
@@ -21357,27 +21357,27 @@
     {
         "marka": "Genel",
         "urun_adi": "LN-HL26U6080-BL-B",
-        "fiyat": "26U W600mm x D800mm Dikili Tip Kabinet"
+        "fiyat": "26U W600mm x D800mm Dikili Tip Rack Kabinet"
     },
     {
         "marka": "Genel",
         "urun_adi": "LN-HL32U6080-BL-B",
-        "fiyat": "32U W600mm x D800mm Dikili Tip Kabinet"
+        "fiyat": "32U W600mm x D800mm Dikili Tip Rack Kabinet"
     },
     {
         "marka": "Genel",
         "urun_adi": "LN-HL36U6080-BL-B",
-        "fiyat": "42U W600mm x D800mm Dikili Tip Kabinet"
+        "fiyat": "42U W600mm x D800mm Dikili Tip Rack Kabinet"
     },
     {
         "marka": "Genel",
         "urun_adi": "LN-HL42U6080-BL-B",
-        "fiyat": "42U W600mm x D800mm Dikili Tip Kabine"
+        "fiyat": "42U W600mm x D800mm Dikili Tip Rack Kabinet"
     },
     {
         "marka": "Genel",
         "urun_adi": "LN-HL47U6080-BL-B",
-        "fiyat": "47U W600mm x D800mm Dikili Tip Kabinet"
+        "fiyat": "47U W600mm x D800mm Dikili Tip Rack Kabinet"
     },
     {
         "marka": "Genel",
@@ -21423,61 +21423,6 @@
         "marka": "Genel",
         "urun_adi": "ÇP 4040 T",
         "fiyat": "400x400x120 mm (1.20 mm) Metal Buat Flanşsız Klemens/Buton Kutusu"
-    },
-    {
-        "marka": "Genel",
-        "urun_adi": "ÇP 2020 F",
-        "fiyat": "200x200x120 mm (1.20 mm) Metal Buat Flanşlı Klemens/Buton Kutusu"
-    },
-    {
-        "marka": "Genel",
-        "urun_adi": "ÇP 2520 F",
-        "fiyat": "250x200x120 mm (1.20 mm) Metal Buat Flanşlı Klemens/Buton Kutusu"
-    },
-    {
-        "marka": "Genel",
-        "urun_adi": "ÇP 3020 F",
-        "fiyat": "300x200x120 mm (1.20 mm) Metal Buat Flanşlı Klemens/Buton Kutusu"
-    },
-    {
-        "marka": "Genel",
-        "urun_adi": "ÇP 3025 F",
-        "fiyat": "300x250x120 mm (1.20 mm) Metal Buat Flanşlı Klemens/Buton Kutusu"
-    },
-    {
-        "marka": "Genel",
-        "urun_adi": "ÇP 3030 F",
-        "fiyat": "300x300x120 mm (1.20 mm) Metal Buat Flanşlı Klemens/Buton Kutusu"
-    },
-    {
-        "marka": "Genel",
-        "urun_adi": "ÇP 4020 F",
-        "fiyat": "400x200x120 mm (1.20 mm) Metal Buat Flanşlı Klemens/Buton Kutusu"
-    },
-    {
-        "marka": "Genel",
-        "urun_adi": "ÇP 4030 F",
-        "fiyat": "400x300x120 mm (1.20 mm) Metal Buat Flanşlı Klemens/Buton Kutusu"
-    },
-    {
-        "marka": "Genel",
-        "urun_adi": "ÇP 4040 F",
-        "fiyat": "400x400x120 mm (1.20 mm) Metal Buat Flanşlı Klemens/Buton Kutusu"
-    },
-    {
-        "marka": "Genel",
-        "urun_adi": "ÇP 1047",
-        "fiyat": "125x230x80 mm H.Free IP54 Opak Buat"
-    },
-    {
-        "marka": "Genel",
-        "urun_adi": "ÇP 1048",
-        "fiyat": "125x350x80 mm H.Free IP54 Opak Buat"
-    },
-    {
-        "marka": "Genel",
-        "urun_adi": "ÇP 1049",
-        "fiyat": "125x460x80 mm H.Free IP54 Opak Buat"
     },
     {
         "marka": "Genel",
